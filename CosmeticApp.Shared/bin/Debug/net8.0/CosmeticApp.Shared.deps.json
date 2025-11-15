@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CosmeticApp.Shared/1.0.0": {
+        "dependencies": {
+          "CosmeticApp.Model": "1.0.0"
+        },
+        "runtime": {
+          "CosmeticApp.Shared.dll": {}
+        }
+      },
+      "CosmeticApp.Model/1.0.0": {
+        "runtime": {
+          "Cosmetic.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": ""
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CosmeticApp.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CosmeticApp.Model/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

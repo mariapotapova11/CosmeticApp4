@@ -1,0 +1,203 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\89831\\Laba3_\\CosmeticApp.ConsoleUI\\CosmeticApp.ConsoleUI.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\89831\\Laba3_\\CosmeticApp.ConsoleUI\\CosmeticApp.ConsoleUI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\89831\\Laba3_\\CosmeticApp.ConsoleUI\\CosmeticApp.ConsoleUI.csproj",
+        "projectName": "CosmeticApp.ConsoleUI",
+        "projectPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.ConsoleUI\\CosmeticApp.ConsoleUI.csproj",
+        "packagesPath": "C:\\Users\\89831\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.ConsoleUI\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\89831\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj": {
+                "projectPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj"
+              },
+              "C:\\Users\\89831\\Laba3_\\CosmeticApp.Logic\\CosmeticApp.Logic.csproj": {
+                "projectPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.Logic\\CosmeticApp.Logic.csproj"
+              },
+              "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj": {
+                "projectPath": "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "EntityFramework": {
+              "target": "Package",
+              "version": "[6.5.1, )"
+            },
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj",
+        "projectName": "CosmeticApp.DataAccessLayer",
+        "projectPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj": {
+                "projectPath": "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Users\\89831\\Laba3_\\CosmeticApp.Logic\\CosmeticApp.Logic.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\89831\\Laba3_\\CosmeticApp.Logic\\CosmeticApp.Logic.csproj",
+        "projectName": "CosmeticApp.Logic",
+        "projectPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.Logic\\CosmeticApp.Logic.csproj",
+        "packagesPath": "C:\\Users\\89831\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.Logic\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\89831\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj": {
+                "projectPath": "C:\\Users\\89831\\Laba3_\\CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj"
+              },
+              "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj": {
+                "projectPath": "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "EntityFramework": {
+              "target": "Package",
+              "version": "[6.5.1, )"
+            },
+            "Ninject": {
+              "target": "Package",
+              "version": "[3.3.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj",
+        "projectName": "CosmeticApp.Model",
+        "projectPath": "C:\\Users\\89831\\Laba3_\\Cosmetic\\CosmeticApp.Model.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    }
+  }
+}

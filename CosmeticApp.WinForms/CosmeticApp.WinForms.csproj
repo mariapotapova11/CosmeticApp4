@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ninject" Version="3.3.6" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CosmeticApp.DataAccessLayer\CosmeticApp.DataAccessLayer.csproj" />
+    <ProjectReference Include="..\CosmeticApp.Logic\CosmeticApp.Logic.csproj" />
+    <ProjectReference Include="..\CosmeticApp.Presenter\CosmeticApp.Presenter.csproj" />
+    <ProjectReference Include="..\CosmeticApp.Shared\CosmeticApp.Shared.csproj" />
+    <ProjectReference Include="..\Cosmetic\CosmeticApp.Model.csproj" />
+  </ItemGroup>
+
+</Project>
