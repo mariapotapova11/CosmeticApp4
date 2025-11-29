@@ -9,14 +9,17 @@
 
   <ItemGroup>
     <PackageReference Include="EntityFramework" Version="6.5.1" />
+    <PackageReference Include="Ninject" Version="3.3.6" />
     <PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.10" />
-    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\CosmeticApp.DataAccessLayer\CosmeticApp.DataAccessLayer.csproj" />
     <ProjectReference Include="..\CosmeticApp.Logic\CosmeticApp.Logic.csproj" />
-    <ProjectReference Include="..\Cosmetic\CosmeticApp.Model.csproj" />
+    <ProjectReference Include="..\CosmeticApp.Presenter\CosmeticApp.Presenter.csproj" />
+    <ProjectReference Include="..\CosmeticApp.Shared\CosmeticApp.Shared.csproj" />
+    <ProjectReference Include="..\Cosmetic\Cosmetic.Model.csproj" />
   </ItemGroup>
 
 </Project>

@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\CosmeticApp.Presenter\CosmeticApp.Presenter.csproj" />
+		<ProjectReference Include="..\CosmeticApp.ConsoleUI\CosmeticApp.ConsoleUI.csproj" />
+		<ProjectReference Include="..\CosmeticApp.Logic\CosmeticApp.Logic.csproj" />
+		<ProjectReference Include="..\CosmeticApp.Shared\CosmeticApp.Shared.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Ninject" Version="3.3.6" />
+	</ItemGroup>
+
+</Project>
