@@ -13,11 +13,11 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CosmeticApp.Shared", "Cosme
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CosmeticApp.Presenter", "CosmeticApp.Presenter\CosmeticApp.Presenter.csproj", "{540DD146-813A-4D6E-906D-D30ABCB07183}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cosmetic.Model", "Cosmetic\Cosmetic.Model.csproj", "{41779EFF-34FE-4668-A75F-5E0714DA830A}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Cosmetic", "Cosmetic\Cosmetic.csproj", "{41779EFF-34FE-4668-A75F-5E0714DA830A}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CosmeticApp.DataAccessLayer", "CosmeticApp.DataAccessLayer\CosmeticApp.DataAccessLayer.csproj", "{1C56826B-C503-4ABC-9C66-BECA4AB753EB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CosmeticApp.DataAccessLayer", "CosmeticApp.DataAccessLayer\CosmeticApp.DataAccessLayer.csproj", "{1C56826B-C503-4ABC-9C66-BECA4AB753EB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bootstrap", "Bootstrap\Bootstrap.csproj", "{C37E604E-8C9A-4D55-90B7-62F6F974DE37}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Bootstrap", "Bootstrap\Bootstrap.csproj", "{C37E604E-8C9A-4D55-90B7-62F6F974DE37}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

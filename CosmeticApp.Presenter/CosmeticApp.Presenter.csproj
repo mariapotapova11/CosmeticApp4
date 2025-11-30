@@ -14,7 +14,7 @@
     <ProjectReference Include="..\CosmeticApp.DataAccessLayer\CosmeticApp.DataAccessLayer.csproj" />
     <ProjectReference Include="..\CosmeticApp.Logic\CosmeticApp.Logic.csproj" />
     <ProjectReference Include="..\CosmeticApp.Shared\CosmeticApp.Shared.csproj" />
-    <ProjectReference Include="..\Cosmetic\Cosmetic.Model.csproj" />
+    <ProjectReference Include="..\Cosmetic\Cosmetic.csproj" />
   </ItemGroup>
 
 </Project>

@@ -19,8 +19,6 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Share
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\CosmeticApp.Shared.runtimeconfig.json
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\CosmeticApp.Shared.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\CosmeticApp.Shared.pdb
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\Cosmetic.Model.dll
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\Cosmetic.Model.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\obj\Debug\net8.0\CosmeticApp.Shared.csproj.AssemblyReference.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\obj\Debug\net8.0\CosmeticApp.Shared.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\obj\Debug\net8.0\CosmeticApp.Shared.AssemblyInfoInputs.cache
@@ -33,3 +31,5 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Share
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\obj\Debug\net8.0\CosmeticApp.Shared.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\obj\Debug\net8.0\CosmeticApp.Shared.genruntimeconfig.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\obj\Debug\net8.0\ref\CosmeticApp.Shared.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\Cosmetic.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Shared\bin\Debug\net8.0\Cosmetic.pdb

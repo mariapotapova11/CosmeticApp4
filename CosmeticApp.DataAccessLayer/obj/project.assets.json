@@ -209,7 +209,7 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Cosmetic.Model/1.0.0": {
+      "Cosmetic/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
@@ -218,10 +218,10 @@
           "System.Data.SqlClient": "4.9.0"
         },
         "compile": {
-          "bin/placeholder/Cosmetic.Model.dll": {}
+          "bin/placeholder/Cosmetic.dll": {}
         },
         "runtime": {
-          "bin/placeholder/Cosmetic.Model.dll": {}
+          "bin/placeholder/Cosmetic.dll": {}
         }
       }
     }
@@ -682,15 +682,15 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Cosmetic.Model/1.0.0": {
+    "Cosmetic/1.0.0": {
       "type": "project",
-      "path": "../Cosmetic/Cosmetic.Model.csproj",
-      "msbuildProject": "../Cosmetic/Cosmetic.Model.csproj"
+      "path": "../Cosmetic/Cosmetic.csproj",
+      "msbuildProject": "../Cosmetic/Cosmetic.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "Cosmetic.Model >= 1.0.0",
+      "Cosmetic >= 1.0.0",
       "Dapper >= 2.1.66",
       "EntityFramework >= 6.5.1",
       "System.Configuration.ConfigurationManager >= 9.0.10",
@@ -724,8 +724,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.Model.csproj": {
-              "projectPath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.Model.csproj"
+            "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.csproj": {
+              "projectPath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.csproj"
             }
           }
         }

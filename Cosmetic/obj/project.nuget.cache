@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "KChGwu720uo=",
+  "dgSpecHash": "x7ksxK8UA4Q=",
   "success": true,
-  "projectFilePath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.Model.csproj",
+  "projectFilePath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\89831\\.nuget\\packages\\entityframework\\6.5.1\\entityframework.6.5.1.nupkg.sha512",
     "C:\\Users\\89831\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",

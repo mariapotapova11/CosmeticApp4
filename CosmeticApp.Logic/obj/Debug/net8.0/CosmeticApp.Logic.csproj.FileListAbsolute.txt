@@ -105,10 +105,8 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\CosmeticApp.Logic.runtimeconfig.json
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\CosmeticApp.Logic.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\CosmeticApp.Logic.pdb
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\Cosmetic.Model.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.pdb
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\Cosmetic.Model.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\obj\Debug\net8.0\CosmeticApp.Logic.csproj.AssemblyReference.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\obj\Debug\net8.0\CosmeticApp.Logic.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\obj\Debug\net8.0\CosmeticApp.Logic.AssemblyInfoInputs.cache
@@ -121,3 +119,5 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\obj\Debug\net8.0\CosmeticApp.Logic.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\obj\Debug\net8.0\CosmeticApp.Logic.genruntimeconfig.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\obj\Debug\net8.0\ref\CosmeticApp.Logic.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\Cosmetic.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Logic\bin\Debug\net8.0\Cosmetic.pdb

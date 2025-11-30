@@ -9,9 +9,11 @@
       "Bootstrap/1.0.0": {
         "dependencies": {
           "CosmeticApp.ConsoleUI": "1.0.0",
+          "CosmeticApp.DataAccessLayer": "1.0.0",
           "CosmeticApp.Logic": "1.0.0",
           "CosmeticApp.Presenter": "1.0.0",
           "CosmeticApp.Shared": "1.0.0",
+          "CosmeticApp.WinForms": "1.0.0",
           "Ninject": "3.3.6"
         },
         "runtime": {
@@ -223,31 +225,20 @@
           "System.Runtime": "4.3.0"
         }
       },
-      "Cosmetic.Model/1.0.0": {
+      "Cosmetic/1.0.0": {
         "dependencies": {
           "EntityFramework": "6.5.1",
           "System.Configuration.ConfigurationManager": "9.0.10",
           "System.Data.SqlClient": "4.9.0"
         },
         "runtime": {
-          "Cosmetic.Model.dll": {
+          "Cosmetic.dll": {
             "assemblyVersion": "1.0.0",
             "fileVersion": "1.0.0.0"
           }
         }
       },
       "CosmeticApp.ConsoleUI/1.0.0": {
-        "dependencies": {
-          "Cosmetic.Model": "1.0.0",
-          "CosmeticApp.DataAccessLayer": "1.0.0",
-          "CosmeticApp.Logic": "1.0.0",
-          "CosmeticApp.Presenter": "1.0.0",
-          "CosmeticApp.Shared": "1.0.0",
-          "EntityFramework": "6.5.1",
-          "Ninject": "3.3.6",
-          "System.Configuration.ConfigurationManager": "9.0.10",
-          "System.Data.SqlClient": "4.9.0"
-        },
         "runtime": {
           "CosmeticApp.ConsoleUI.dll": {
             "assemblyVersion": "1.0.0",
@@ -257,7 +248,7 @@
       },
       "CosmeticApp.DataAccessLayer/1.0.0": {
         "dependencies": {
-          "Cosmetic.Model": "1.0.0",
+          "Cosmetic": "1.0.0",
           "Dapper": "2.1.66",
           "EntityFramework": "6.5.1",
           "System.Configuration.ConfigurationManager": "9.0.10",
@@ -272,7 +263,7 @@
       },
       "CosmeticApp.Logic/1.0.0": {
         "dependencies": {
-          "Cosmetic.Model": "1.0.0",
+          "Cosmetic": "1.0.0",
           "CosmeticApp.DataAccessLayer": "1.0.0",
           "EntityFramework": "6.5.1",
           "Ninject": "3.3.6"
@@ -286,7 +277,7 @@
       },
       "CosmeticApp.Presenter/1.0.0": {
         "dependencies": {
-          "Cosmetic.Model": "1.0.0",
+          "Cosmetic": "1.0.0",
           "CosmeticApp.DataAccessLayer": "1.0.0",
           "CosmeticApp.Logic": "1.0.0",
           "CosmeticApp.Shared": "1.0.0",
@@ -301,10 +292,22 @@
       },
       "CosmeticApp.Shared/1.0.0": {
         "dependencies": {
-          "Cosmetic.Model": "1.0.0"
+          "Cosmetic": "1.0.0"
         },
         "runtime": {
           "CosmeticApp.Shared.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "CosmeticApp.WinForms/1.0.0": {
+        "dependencies": {
+          "CosmeticApp.DataAccessLayer": "1.0.0",
+          "CosmeticApp.Shared": "1.0.0"
+        },
+        "runtime": {
+          "CosmeticApp.WinForms.dll": {
             "assemblyVersion": "1.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -486,7 +489,7 @@
       "path": "system.threading.tasks/4.3.0",
       "hashPath": "system.threading.tasks.4.3.0.nupkg.sha512"
     },
-    "Cosmetic.Model/1.0.0": {
+    "Cosmetic/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -512,6 +515,11 @@
       "sha512": ""
     },
     "CosmeticApp.Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CosmeticApp.WinForms/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

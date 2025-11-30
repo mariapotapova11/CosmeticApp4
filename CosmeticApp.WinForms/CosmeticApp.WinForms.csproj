@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<OutputType>WinExe</OutputType>
+		<OutputType>Library</OutputType>
+		<!-- Меняем WinExe на Library -->
 		<TargetFramework>net8.0-windows</TargetFramework>
 		<UseWindowsForms>true</UseWindowsForms>
 		<ImplicitUsings>enable</ImplicitUsings>
@@ -8,7 +9,7 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="..\Bootstrap\Bootstrap.csproj" />
+		<ProjectReference Include="..\CosmeticApp.DataAccessLayer\CosmeticApp.DataAccessLayer.csproj" />
 		<ProjectReference Include="..\CosmeticApp.Shared\CosmeticApp.Shared.csproj" />
 	</ItemGroup>
 </Project>

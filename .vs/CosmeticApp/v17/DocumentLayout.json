@@ -1,0 +1,338 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99084CC2-4C9B-4335-B027-7CBF31465F85}|CosmeticApp.WinForms\\CosmeticApp.WinForms.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99084CC2-4C9B-4335-B027-7CBF31465F85}|CosmeticApp.WinForms\\CosmeticApp.WinForms.csproj|solutionrelative:cosmeticapp.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99084CC2-4C9B-4335-B027-7CBF31465F85}|CosmeticApp.WinForms\\CosmeticApp.WinForms.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.winforms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99084CC2-4C9B-4335-B027-7CBF31465F85}|CosmeticApp.WinForms\\CosmeticApp.WinForms.csproj|solutionrelative:cosmeticapp.winforms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99084CC2-4C9B-4335-B027-7CBF31465F85}|CosmeticApp.WinForms\\CosmeticApp.WinForms.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.winforms\\addeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99084CC2-4C9B-4335-B027-7CBF31465F85}|CosmeticApp.WinForms\\CosmeticApp.WinForms.csproj|solutionrelative:cosmeticapp.winforms\\addeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD4CC489-30F5-4BC8-A2B0-A32631F48FE5}|CosmeticApp.Shared\\CosmeticApp.Shared.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.shared\\icosmeticview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD4CC489-30F5-4BC8-A2B0-A32631F48FE5}|CosmeticApp.Shared\\CosmeticApp.Shared.csproj|solutionrelative:cosmeticapp.shared\\icosmeticview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{540DD146-813A-4D6E-906D-D30ABCB07183}|CosmeticApp.Presenter\\CosmeticApp.Presenter.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.presenter\\cosmeticpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{540DD146-813A-4D6E-906D-D30ABCB07183}|CosmeticApp.Presenter\\CosmeticApp.Presenter.csproj|solutionrelative:cosmeticapp.presenter\\cosmeticpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{540DD146-813A-4D6E-906D-D30ABCB07183}|CosmeticApp.Presenter\\CosmeticApp.Presenter.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.presenter\\consolepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{540DD146-813A-4D6E-906D-D30ABCB07183}|CosmeticApp.Presenter\\CosmeticApp.Presenter.csproj|solutionrelative:cosmeticapp.presenter\\consolepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66928E63-4565-45AA-AFE5-F3622B00E7B0}|CosmeticApp.Logic\\CosmeticApp.Logic.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.logic\\repositorymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66928E63-4565-45AA-AFE5-F3622B00E7B0}|CosmeticApp.Logic\\CosmeticApp.Logic.csproj|solutionrelative:cosmeticapp.logic\\repositorymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66928E63-4565-45AA-AFE5-F3622B00E7B0}|CosmeticApp.Logic\\CosmeticApp.Logic.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.logic\\icosmeticlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66928E63-4565-45AA-AFE5-F3622B00E7B0}|CosmeticApp.Logic\\CosmeticApp.Logic.csproj|solutionrelative:cosmeticapp.logic\\icosmeticlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66928E63-4565-45AA-AFE5-F3622B00E7B0}|CosmeticApp.Logic\\CosmeticApp.Logic.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.logic\\cosmeticlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66928E63-4565-45AA-AFE5-F3622B00E7B0}|CosmeticApp.Logic\\CosmeticApp.Logic.csproj|solutionrelative:cosmeticapp.logic\\cosmeticlogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|solutionrelative:cosmeticapp.dataaccesslayer\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|solutionrelative:cosmeticapp.dataaccesslayer\\entityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|solutionrelative:cosmeticapp.dataaccesslayer\\dapperrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.dataaccesslayer\\appdbcontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C56826B-C503-4ABC-9C66-BECA4AB753EB}|CosmeticApp.DataAccessLayer\\CosmeticApp.DataAccessLayer.csproj|solutionrelative:cosmeticapp.dataaccesslayer\\appdbcontex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{760E4006-A3FE-41E7-B24F-17575362B690}|CosmeticApp.ConsoleUI\\CosmeticApp.ConsoleUI.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmeticapp.consoleui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{760E4006-A3FE-41E7-B24F-17575362B690}|CosmeticApp.ConsoleUI\\CosmeticApp.ConsoleUI.csproj|solutionrelative:cosmeticapp.consoleui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41779EFF-34FE-4668-A75F-5E0714DA830A}|Cosmetic\\Cosmetic.Model.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmetic\\idomainobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41779EFF-34FE-4668-A75F-5E0714DA830A}|Cosmetic\\Cosmetic.Model.csproj|solutionrelative:cosmetic\\idomainobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41779EFF-34FE-4668-A75F-5E0714DA830A}|Cosmetic\\Cosmetic.Model.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\cosmetic\\cosmetic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41779EFF-34FE-4668-A75F-5E0714DA830A}|Cosmetic\\Cosmetic.Model.csproj|solutionrelative:cosmetic\\cosmetic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C37E604E-8C9A-4D55-90B7-62F6F974DE37}|Bootstrap\\Bootstrap.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\bootstrap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C37E604E-8C9A-4D55-90B7-62F6F974DE37}|Bootstrap\\Bootstrap.csproj|solutionrelative:bootstrap\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C37E604E-8C9A-4D55-90B7-62F6F974DE37}|Bootstrap\\Bootstrap.csproj|c:\\users\\89831\\onedrive\\\u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0430\u0438\u0441\\cosmeticapp4\\bootstrap\\applicationrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C37E604E-8C9A-4D55-90B7-62F6F974DE37}|Bootstrap\\Bootstrap.csproj|solutionrelative:bootstrap\\applicationrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConsolePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Presenter\\ConsolePresenter.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.Presenter\\ConsolePresenter.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Presenter\\ConsolePresenter.cs",
+              "RelativeToolTip": "CosmeticApp.Presenter\\ConsolePresenter.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAswPEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T06:33:52.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Bootstrap\\Program.cs",
+              "RelativeDocumentMoniker": "Bootstrap\\Program.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Bootstrap\\Program.cs",
+              "RelativeToolTip": "Bootstrap\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAYwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T14:22:57.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.WinForms\\Program.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.WinForms\\Program.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.WinForms\\Program.cs",
+              "RelativeToolTip": "CosmeticApp.WinForms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:23:01.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.WinForms\\MainForm.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.WinForms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.WinForms\\MainForm.cs",
+              "RelativeToolTip": "CosmeticApp.WinForms\\MainForm.cs",
+              "ViewState": "AgIAAGwBAAAAAAAAAAAowJ8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:22:50.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditForm.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.WinForms\\AddEditForm.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.WinForms\\AddEditForm.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.WinForms\\AddEditForm.cs",
+              "RelativeToolTip": "CosmeticApp.WinForms\\AddEditForm.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAswIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:22:35.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICosmeticView.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Shared\\ICosmeticView.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.Shared\\ICosmeticView.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Shared\\ICosmeticView.cs",
+              "RelativeToolTip": "CosmeticApp.Shared\\ICosmeticView.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwEsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:22:16.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CosmeticPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Presenter\\CosmeticPresenter.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.Presenter\\CosmeticPresenter.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Presenter\\CosmeticPresenter.cs",
+              "RelativeToolTip": "CosmeticApp.Presenter\\CosmeticPresenter.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAowMwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:22:01.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RepositoryModule.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Logic\\RepositoryModule.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.Logic\\RepositoryModule.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Logic\\RepositoryModule.cs",
+              "RelativeToolTip": "CosmeticApp.Logic\\RepositoryModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:21:44.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICosmeticLogic.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Logic\\ICosmeticLogic.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.Logic\\ICosmeticLogic.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Logic\\ICosmeticLogic.cs",
+              "RelativeToolTip": "CosmeticApp.Logic\\ICosmeticLogic.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:21:31.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CosmeticLogic.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Logic\\CosmeticLogic.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.Logic\\CosmeticLogic.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.Logic\\CosmeticLogic.cs",
+              "RelativeToolTip": "CosmeticApp.Logic\\CosmeticLogic.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAkwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:21:21.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\IRepository.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.DataAccessLayer\\IRepository.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\IRepository.cs",
+              "RelativeToolTip": "CosmeticApp.DataAccessLayer\\IRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAqwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:21:05.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EntityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\EntityRepository.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.DataAccessLayer\\EntityRepository.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\EntityRepository.cs",
+              "RelativeToolTip": "CosmeticApp.DataAccessLayer\\EntityRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAkwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:20:52.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DapperRepository.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\DapperRepository.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.DataAccessLayer\\DapperRepository.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\DapperRepository.cs",
+              "RelativeToolTip": "CosmeticApp.DataAccessLayer\\DapperRepository.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAuwHsAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:20:40.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContex.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\AppDbContex.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.DataAccessLayer\\AppDbContex.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.DataAccessLayer\\AppDbContex.cs",
+              "RelativeToolTip": "CosmeticApp.DataAccessLayer\\AppDbContex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:20:29.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.ConsoleUI\\Program.cs",
+              "RelativeDocumentMoniker": "CosmeticApp.ConsoleUI\\Program.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\CosmeticApp.ConsoleUI\\Program.cs",
+              "RelativeToolTip": "CosmeticApp.ConsoleUI\\Program.cs",
+              "ViewState": "AgIAAPQAAAAAAAAAAADwvykBAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:20:14.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDomainObject.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Cosmetic\\IDomainObject.cs",
+              "RelativeDocumentMoniker": "Cosmetic\\IDomainObject.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Cosmetic\\IDomainObject.cs",
+              "RelativeToolTip": "Cosmetic\\IDomainObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:19:59.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Cosmetic.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Cosmetic\\Cosmetic.cs",
+              "RelativeDocumentMoniker": "Cosmetic\\Cosmetic.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Cosmetic\\Cosmetic.cs",
+              "RelativeToolTip": "Cosmetic\\Cosmetic.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:19:48.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ApplicationRunner.cs",
+              "DocumentMoniker": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Bootstrap\\ApplicationRunner.cs",
+              "RelativeDocumentMoniker": "Bootstrap\\ApplicationRunner.cs",
+              "ToolTip": "C:\\Users\\89831\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\\u0410\u0418\u0421\\CosmeticApp4\\Bootstrap\\ApplicationRunner.cs",
+              "RelativeToolTip": "Bootstrap\\ApplicationRunner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:19:35.223Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

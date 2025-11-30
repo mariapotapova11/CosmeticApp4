@@ -32,13 +32,11 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Prese
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Presenter.runtimeconfig.json
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Presenter.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Presenter.pdb
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\Cosmetic.Model.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Logic.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Shared.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Logic.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.Shared.pdb
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\Cosmetic.Model.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\obj\Debug\net8.0\CosmeticApp.Presenter.csproj.AssemblyReference.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\obj\Debug\net8.0\CosmeticApp.Presenter.GeneratedMSBuildEditorConfig.editorconfig
@@ -52,3 +50,5 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Prese
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\obj\Debug\net8.0\CosmeticApp.Presenter.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\obj\Debug\net8.0\CosmeticApp.Presenter.genruntimeconfig.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\obj\Debug\net8.0\ref\CosmeticApp.Presenter.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\Cosmetic.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.Presenter\bin\Debug\net8.0\Cosmetic.pdb

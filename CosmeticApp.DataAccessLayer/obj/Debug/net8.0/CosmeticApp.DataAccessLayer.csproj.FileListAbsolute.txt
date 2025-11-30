@@ -7,8 +7,6 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataA
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.runtimeconfig.json
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.dll
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\CosmeticApp.DataAccessLayer.pdb
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\Cosmetic.Model.dll
-C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\Cosmetic.Model.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\obj\Debug\net8.0\CosmeticApp.DataAccessLayer.csproj.AssemblyReference.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\obj\Debug\net8.0\Cosmetic.E1BF653C.Up2Date
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\obj\Debug\net8.0\CosmeticApp.DataAccessLayer.dll
@@ -16,3 +14,5 @@ C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataA
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\obj\Debug\net8.0\CosmeticApp.DataAccessLayer.pdb
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\obj\Debug\net8.0\CosmeticApp.DataAccessLayer.genruntimeconfig.cache
 C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\obj\Debug\net8.0\ref\CosmeticApp.DataAccessLayer.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\Cosmetic.dll
+C:\Users\89831\OneDrive\Документы\АИС\CosmeticApp4\CosmeticApp.DataAccessLayer\bin\Debug\net8.0\Cosmetic.pdb

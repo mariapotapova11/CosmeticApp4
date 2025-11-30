@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CosmeticApp.Logic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86e92b85a8e4870273ff2051e0ade9c0aded5989")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd9eff61b1b9fde09d406d10f2d07b94e03d48bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("CosmeticApp.Logic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CosmeticApp.Logic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

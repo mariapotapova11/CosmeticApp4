@@ -358,7 +358,7 @@
           }
         }
       },
-      "Cosmetic.Model/1.0.0": {
+      "Cosmetic/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
@@ -367,17 +367,17 @@
           "System.Data.SqlClient": "4.9.0"
         },
         "compile": {
-          "bin/placeholder/Cosmetic.Model.dll": {}
+          "bin/placeholder/Cosmetic.dll": {}
         },
         "runtime": {
-          "bin/placeholder/Cosmetic.Model.dll": {}
+          "bin/placeholder/Cosmetic.dll": {}
         }
       },
       "CosmeticApp.DataAccessLayer/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "Cosmetic.Model": "1.0.0",
+          "Cosmetic": "1.0.0",
           "Dapper": "2.1.66",
           "EntityFramework": "6.5.1",
           "System.Configuration.ConfigurationManager": "9.0.10",
@@ -394,7 +394,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "Cosmetic.Model": "1.0.0",
+          "Cosmetic": "1.0.0",
           "CosmeticApp.DataAccessLayer": "1.0.0",
           "EntityFramework": "6.5.1",
           "Ninject": "3.3.6"
@@ -410,7 +410,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "Cosmetic.Model": "1.0.0"
+          "Cosmetic": "1.0.0"
         },
         "compile": {
           "bin/placeholder/CosmeticApp.Shared.dll": {}
@@ -1459,10 +1459,10 @@
         "system.threading.tasks.nuspec"
       ]
     },
-    "Cosmetic.Model/1.0.0": {
+    "Cosmetic/1.0.0": {
       "type": "project",
-      "path": "../Cosmetic/Cosmetic.Model.csproj",
-      "msbuildProject": "../Cosmetic/Cosmetic.Model.csproj"
+      "path": "../Cosmetic/Cosmetic.csproj",
+      "msbuildProject": "../Cosmetic/Cosmetic.csproj"
     },
     "CosmeticApp.DataAccessLayer/1.0.0": {
       "type": "project",
@@ -1482,7 +1482,7 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "Cosmetic.Model >= 1.0.0",
+      "Cosmetic >= 1.0.0",
       "CosmeticApp.DataAccessLayer >= 1.0.0",
       "CosmeticApp.Logic >= 1.0.0",
       "CosmeticApp.Shared >= 1.0.0",
@@ -1525,8 +1525,8 @@
             "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\CosmeticApp.Shared\\CosmeticApp.Shared.csproj": {
               "projectPath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\CosmeticApp.Shared\\CosmeticApp.Shared.csproj"
             },
-            "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.Model.csproj": {
-              "projectPath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.Model.csproj"
+            "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.csproj": {
+              "projectPath": "C:\\Users\\89831\\OneDrive\\Документы\\АИС\\CosmeticApp4\\Cosmetic\\Cosmetic.csproj"
             }
           }
         }
